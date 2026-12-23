@@ -7,3 +7,4 @@ MCU sends three separate pulses and if the generator was unable to start it show
 If the MCU was able to read a current sensor value greater than threshold it shows relevant message.
 If fuel level is lower than 10% MCU sends a message and then go to .
 If the user chose 'no' the MCU go to sleep.
+If neither button was pressed the generator will automatically starts after battery level below 30%.
